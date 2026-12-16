@@ -25,6 +25,7 @@
 - CSS 自定义属性（低饱和配色）、响应式移动优先布局、`position: sticky` 标签导航
 - `localStorage` 本地持久化
 - 静态结构化数据存放在 `data/` 目录
+- 站点通过 GitHub Pages 从 `main` 分支静态托管发布
 
 ## 快速开始
 
@@ -51,9 +52,6 @@ tft-companion/
 │   ├── traits.json      # 羁绊名称、效果与层级断点
 │   ├── probability.json# 各等级来牌概率
 │   └── items.json      # 装备译名与类型映射
-├── .github/
-│   └── workflows/
-│       └── deploy.yml  # 推送到 main 后自动部署 GitHub Pages
 ├── .gitignore
 ├── LICENSE
 └── README.md
