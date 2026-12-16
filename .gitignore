@@ -1,0 +1,16 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 依赖与构建（当前项目无构建步骤，预留）
+node_modules/
+dist/
+build/
+
+# 日志与临时文件
+*.log
+*.tmp
