@@ -14,7 +14,8 @@ let picked = new Set();
 const $ = (sel) => document.querySelector(sel);
 
 async function loadJSON(path) {
-  const res = await fetch(path);
+  const sep = path.includes("?") ? "&" : "?";
+  const res = await fetch(path + sep + "v=3");
   if (!res.ok) throw new Error("加载失败: " + path);
   return res.json();
 }
