@@ -228,12 +228,17 @@ function renderItems() {
 
 /* ---------- 启动 ---------- */
 async function init() {
-  [CHAMPS, TRAITS, PROB, ITEMS] = await Promise.all([
-    loadJSON("data/champions.json"),
+  const [c1, c2, t, p, i] = await Promise.all([
+    loadJSON("data/champions.1.json"),
+    loadJSON("data/champions.2.json"),
     loadJSON("data/traits.json"),
     loadJSON("data/probability.json"),
     loadJSON("data/items.json"),
   ]);
+  CHAMPS = [...c1, ...c2];
+  TRAITS = t;
+  PROB = p;
+  ITEMS = i;
   traitById = Object.fromEntries(TRAITS.map((t) => [t.id, t]));
 
   initTabs();
