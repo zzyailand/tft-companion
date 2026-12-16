@@ -46,8 +46,9 @@ tft-companion/
 ├── styles.css          # 全部样式与响应式规则
 ├── app.js              # 数据加载、筛选、记录状态与渲染逻辑
 ├── data/
-│   ├── champions.json  # 棋子（费用 / 羁绊 / 技能 / 推荐装备）
-│   ├── traits.json     # 羁绊名称、效果与层级断点
+│   ├── champions.1.json # 棋子前 47 枚（费用 / 羁绊 / 技能 / 推荐装备）
+│   ├── champions.2.json # 棋子后 47 枚
+│   ├── traits.json      # 羁绊名称、效果与层级断点
 │   ├── probability.json# 各等级来牌概率
 │   └── items.json      # 装备译名与类型映射
 ├── .github/
