@@ -17,6 +17,7 @@
   <nav class="tabs" id="tabs">
     <button class="on" data-p="champs">棋子图鉴</button>
     <button data-p="tracker">抓棋记录</button>
+    <button data-p="builder">构思本</button>
     <button data-p="odds">概率表</button>
     <button data-p="items">装备速查</button>
   </nav>
@@ -49,6 +50,48 @@
       <h2><span class="bar"></span>点选加入持有</h2>
       <div class="sub">点击棋子切换持有状态，记录自动保存在本机。</div>
       <div id="trackerPicker" class="champ-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 构思本 ============ -->
+  <section class="page" id="builder">
+    <div class="card">
+      <h2><span class="bar"></span>我的阵容</h2>
+      <div class="sub">手动记录几套构思中的阵容，数据仅保存在本机浏览器。</div>
+      <div class="builder-builds" id="buildList"></div>
+      <div class="row-actions">
+        <button class="btn" id="newBuild">＋ 新建阵容</button>
+        <button class="btn ghost" id="deleteBuild">删除当前阵容</button>
+      </div>
+      <div class="field">
+        <label>阵容名称</label>
+        <input id="buildName" type="text" placeholder="给这套阵容起个名字">
+      </div>
+      <div class="field">
+        <label>备注 / 思路</label>
+        <textarea id="buildNote" rows="3" placeholder="核心思路、站位、节奏……"></textarea>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2><span class="bar"></span>激活羁绊</h2>
+      <div class="sub" id="builderTraitNote">先从下方棋子库加入棋子</div>
+      <div class="trait-progress" id="builderTraits"></div>
+    </div>
+
+    <div class="card">
+      <h2><span class="bar"></span>阵容棋子</h2>
+      <div id="builderUnits"></div>
+    </div>
+
+    <div class="card">
+      <h2><span class="bar"></span>棋子库</h2>
+      <div class="seg" id="builderCostSeg"></div>
+      <div class="field">
+        <label>按羁绊筛选</label>
+        <select id="builderTraitFilter"><option value="">全部羁绊</option></select>
+      </div>
+      <div id="builderPool" class="champ-grid"></div>
     </div>
   </section>
 
